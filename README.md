@@ -8,7 +8,7 @@ A responsive, standalone portfolio for GitHub Pages. It combines creative work, 
 2. Commit the upload to the `main` branch.
 3. In the repository, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source if it is not already selected.
 4. The included workflow deploys the site on each push to `main`. When the first deployment succeeds, the public site will be available at:
-
+<https://prajwalbhat-portfolio.vercel.app/>
    <https://prajwalbhat-14.github.io/Prajwalbhat-portfolio/>
 
 ## Site files
